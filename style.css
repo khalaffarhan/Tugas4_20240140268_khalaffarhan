@@ -1,0 +1,290 @@
+/* ==========================================
+   TABLE HTML — REAL MADRID SQUAD
+   External Stylesheet: table.css
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap');
+
+/* -------- RESET & BASE -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0e1a;
+  background-image:
+    radial-gradient(ellipse at top, #0f1d3a 0%, #0a0e1a 60%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #e8e8e8;
+  min-height: 100vh;
+}
+
+/* -------- HEADER -------- */
+header {
+  text-align: center;
+  padding: 48px 20px 32px;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.header-logo {
+  display: inline-block;
+  border: 2px solid #FFD700;
+  padding: 6px 20px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.badge-text {
+  font-family: 'Oswald', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #FFD700;
+  font-weight: 600;
+}
+
+h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: #ffffff;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.header-subtitle {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.45);
+  text-transform: uppercase;
+}
+
+/* -------- MAIN -------- */
+main {
+  padding: 32px 20px 48px;
+}
+
+/* -------- #judul -------- */
+#judul {
+  font-family: 'Oswald', sans-serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #FFD700;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* -------- TABLE -------- */
+#player-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 860px;
+  max-width: 100%;
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+caption {
+  caption-side: bottom;
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+  letter-spacing: 1px;
+  padding-top: 14px;
+  text-align: center;
+}
+
+/* -------- HEADER ROW -------- */
+#header-row {
+  background-color: #002147;
+}
+
+#jdl {
+  font-family: 'Oswald', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #FFD700;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 14px 0;
+  margin: 0;
+}
+
+/* -------- TABLE ROWS -------- */
+tbody tr {
+  background-color: #111827;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #0d1520;
+}
+
+tbody tr:hover {
+  background-color: #1a2a3a;
+}
+
+tbody tr:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+/* -------- PHOTO CELL -------- */
+.photo-cell {
+  width: 190px;
+  padding: 20px 16px;
+  vertical-align: middle;
+  text-align: center;
+  border-right: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.photo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.player-photo {
+  width: 150px;
+  height: 170px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 215, 0, 0.4);
+  display: block;
+}
+
+.number-badge {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  width: 34px;
+  height: 34px;
+  background-color: #FFD700;
+  color: #002147;
+  font-family: 'Oswald', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #0a0e1a;
+}
+
+/* -------- INFO CELL -------- */
+.info-cell {
+  padding: 20px 24px;
+  vertical-align: middle;
+  border-right: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.player-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.player-name-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.player-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* -------- ID SELECTORS (sesuai modul) -------- */
+#member {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  min-width: 90px;
+  display: inline-block;
+  margin: 0;
+}
+
+#mnama {
+  font-family: 'Oswald', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-transform: uppercase;
+  display: inline-block;
+  cursor: pointer;
+  margin: 0;
+}
+
+#mposisi {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #e8e8e8;
+  display: inline-block;
+  cursor: pointer;
+  margin: 0;
+}
+
+#mtgl {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #e8e8e8;
+  display: inline-block;
+  cursor: pointer;
+  margin: 0;
+}
+
+#msub {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #e8e8e8;
+  display: inline-block;
+  cursor: pointer;
+  margin: 0;
+}
+
+/* -------- POSITION TAGS -------- */
+.position-tag {
+  display: inline-block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 3px 10px;
+  border-radius: 3px;
+  margin-top: 8px;
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.position-tag.forward  { background-color: rgba(220, 38, 38, 0.18); color: #f87171; border: 1px solid rgba(220,38,38,0.35); }
+.position-tag.mid      { background-color: rgba(59, 130, 246, 0.18); color: #93c5fd; border: 1px solid rgba(59,130,246,0.35); }
+.position-tag.defender { background-color: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.35); }
+.position-tag.keeper   { background-color: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245,158,11,0.35); }
+
+/* -------- DIVIDERS -------- */
+.left-div  { width: 100px; display: inline-block; }
+.right-div { display: inline-block; }
+
+/* -------- FOOTER -------- */
+footer {
+  text-align: center;
+  padding: 24px 20px;
+  border-top: 1px solid rgba(255, 215, 0, 0.1);
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.2);
+  text-transform: uppercase;
+}
